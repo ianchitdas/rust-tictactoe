@@ -1,0 +1,30 @@
+# Cargo build artifacts (bulky generated files)
+/target/
+
+# Windows debug symbols & MSVC artifacts
+*.pdb
+
+# Rust backup files
+**/*.rs.bk
+
+# Note: Cargo.lock is kept tracked for reproducible builds of this binary crate.
+# Uncomment the line below if you prefer not to track it:
+# Cargo.lock
+
+# IDE / Editor directories & files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / local config files
+.env
+.env.*
+!.env.example
